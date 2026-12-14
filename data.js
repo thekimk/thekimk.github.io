@@ -2113,6 +2113,11 @@ const DATA_I18N = {
  "service": {
   "정부·공공기관 평가": [
    [
+    "2026.12",
+    "국직부대 암호장비 유지보수 용역사업 평가위원",
+    "국군지휘통신사령부"
+   ],
+   [
     "2026.08",
     "개도국정보접근센터 구축 및 운영 사업 종료평가 및 운영성과분석 용역 평가위원",
     "한국지능정보사회진흥원"
@@ -4988,6 +4993,11 @@ const DATA_I18N = {
  ],
  "service": {
   "Government & Public Sector": [
+   [
+    "2026.12",
+    "Evaluation Committee Member",
+    "Republic of Korea Defense Communication Command"
+   ],
    [
     "2026.08",
     "Evaluation Committee Member, Final Evaluation and Performance Analysis of the Information Access Center for Developing Countries Project",
