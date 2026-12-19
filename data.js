@@ -163,6 +163,8 @@ const DATA_I18N = {
     "J7",
     "C2",
     "W6",
+    "W6",
+    "W6",
     "W3",
     "W2",
     "W1"
@@ -629,6 +631,22 @@ const DATA_I18N = {
   }
  ],
  "pubs": [
+  {
+   "id": "W6",
+   "type": "wp",
+   "authors": "Jaewoo Kim, Kyungwon Kim, Poongjin Cho*",
+   "date": "2027",
+   "title": "Why high-frequency GARCH-MIDAS forecasts of Bitcoin volatility overshoot: Evidence\nfrom horizon-specific elasticities and estimation frequency",
+   "venue": "Working paper"
+  },
+  {
+   "id": "W6",
+   "type": "wp",
+   "authors": "Jihyun Won, Kyungwon Kim, Poongjin Cho*",
+   "date": "2027",
+   "title": "Return-spread entropy meets causality: Fusing high-frequency cross-asset\ngraphs for Bitcoin realized volatility forecasting",
+   "venue": "Working paper"
+  },
   {
    "id": "W6",
    "type": "wp",
@@ -3067,6 +3085,8 @@ const DATA_I18N = {
     "J7",
     "C2",
     "W6",
+    "W6",
+    "W6",
     "W3",
     "W2",
     "W1"
@@ -3533,6 +3553,22 @@ const DATA_I18N = {
   }
  ],
  "pubs": [
+  {
+   "id": "W6",
+   "type": "wp",
+   "authors": "Byounghwa Lee, Kyungwon Kim*",
+   "date": "2027",
+   "title": "A Decision Attribution Framework for Evaluating Robust Measurement Selection under Model Misspecification in Inventory and Maintenance Decision Support",
+   "venue": "Working paper"
+  },
+  {
+   "id": "W6",
+   "type": "wp",
+   "authors": "Byounghwa Lee, Kyungwon Kim*",
+   "date": "2027",
+   "title": "A Decision Attribution Framework for Evaluating Robust Measurement Selection under Model Misspecification in Inventory and Maintenance Decision Support",
+   "venue": "Working paper"
+  },
   {
    "id": "W6",
    "type": "wp",
