@@ -157,6 +157,7 @@ const DATA_I18N = {
    "key": "J7",
    "art": "wave",
    "papers": [
+    "K9",
     "B5",
     "B4",
     "B2",
@@ -166,8 +167,7 @@ const DATA_I18N = {
     "W7",
     "W6",
     "W3",
-    "W2",
-    "W1"
+    "W2"
    ],
    "img": "images/rcards/B5.png",
    "figFrom": "B5"
@@ -688,15 +688,6 @@ const DATA_I18N = {
    "venue": "Working paper"
   },
   {
-   "id": "W1",
-   "type": "wp",
-   "authors": "이준형, 김경원*",
-   "date": "2027",
-   "title": "동태적 마케팅 지식 통합을 통한 이커머스 구매 전환 예측 프레임워크: 데이터 중심 AI 접근법",
-   "en": "A Data-Centric AI Framework for E-Commerce Purchase Conversion Prediction via Dynamic Marketing Knowledge Integration",
-   "venue": "Working paper"
-  },
-  {
    "id": "J13",
    "type": "intl",
    "authors": "Poongjin Cho, Kyungwon Kim*",
@@ -903,6 +894,20 @@ const DATA_I18N = {
    "doi": "https://doi.org/10.1016/j.physa.2013.06.016",
    "abstract": "The volatility of financial markets is often assumed constant, but phenomena such as volatility clustering and jumps in volatility suggest that this assumption is rarely true. Numerous studies have been conducted to investigate the jump or breakpoint of the volatility phenomenon, and their findings have been applied in modeling volatility. However, few studies address the issue from a practical point of view. Specifically, a financial crisis accompanied by markedly increased volatility can be approached from this perspective to suggest the persistence or termination of a crisis. This paper develops the ICSS-CRISIS algorithm, a new approach to identify a crisis period along with the conditions for the ICSS algorithm which represents the structural breakpoints of volatility. This algorithm recommends a guideline to determine whether an existing crisis in the market resulted from financial volatility, was terminated, or is continuing. The method is tested along with the ICSS algorithm to prove the effectiveness of Credit Default Swap index data.",
    "detail": "392(20), 4977-4988"
+  },
+  {
+   "id": "K9",
+   "type": "kci",
+   "authors": "이준형, 김경원*",
+   "index": "KCI",
+   "date": "2026.11.01",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406098",
+   "title": "동태적 마케팅 지식 통합을 통한 이커머스 구매 전환 예측 프레임워크: 데이터 중심 AI 접근법",
+   "en": "A Data-Centric AI Framework for E-Commerce Purchase Conversion Prediction via Dynamic Marketing Knowledge Integration",
+   "venue": "마케팅연구",
+   "doi": "https://doi.org/10.15830/kjm.2026.41.4.129",
+   "abstract": "본 연구는 극단적인 클래스 불균형(전환율 0.1234%)을 지닌 전자상거래 고객관계관리(CRM) 환경에서, 모형의 구조적 복잡성보다 데이터 표현력의 질적 보강을 우선시하는 데이터 중심 인공지능(Data-Centric AI) 기반의 도메인 지식 특성 공학 프레임워크를 제안하고 실증하였다. 전통적 고객 분석의 정적 모델링 한계를 보완하기 위해, 소비자 습관화, 상황 의존적 선호, 고객 생애 가치, 정보 엔트로피 이론에 기반한 4대 동태적 상태 변수군(구매 및 재구매 주기, 시계열적 반응, 마케팅 피로도, 마케팅 채널 효과성)을 구축하고 이를 모형에 귀납적 편향으로 통합 주입하였다. 2개년에 걸친 1억 7,200만 건의 다채널 메시징 로그와 원분포 홀드아웃 테스트 세트를 바탕으로 총 9종의 머신러닝, 심층 신경망, 정형 딥러닝 알고리즘을 비교 검증하였다. 실증 분석 결과, 도메인 지식이 통합된 트리 기반 앙상블 모형인 XGBoost가 정형 및 시계열 특화 딥러닝(TabNet, LSTM 등)을 제치고 가장 우수한 분류 성능(F1-score 0.3806, PR-AUC 0.3620)을 기록하였으며, 베이스라인 대비 재현율(Recall)을 30.74%에서 52.30%로 70.1% 대폭 향상시켰다. 변수 절삭 및 SHAP 분석 결과, 모형 내부에서 마케팅 피로도 축이 비반응 인스턴스를 사전에 걸러내는 1차 음성 스크리닝 신호로 작용하고, 시계열 축이 발송 타이밍 적합도를 조율하며, 주기 및 고관여 행동 최근성이 최종 전환 확률을 정밀화하는 계층적 다단계 예측 신호 가중치 패턴(Hierarchical Predictive Pattern)이 형성됨을 확인하였다. 아울러 상위 타겟팅 시뮬레이션 결과, 테스트 세트 상위 0.78% 선별만으로 전체 전환 건수의 95.83%를 포착하고 발송 물량을 99.22% 절감할 수 있는 실무적 비용 효율성을 확인하였다. 본 연구는 희소 CRM 정형 데이터 환경에서 맹목적인 심층 아키텍처 확장보다 도메인 이론에 기반한 경량화 모형이 예측 성능, 설명력, 운영 경제성 측면에서 실무적으로 우수한 대안이 됨을 입증하고, 동태적 마케팅 오케스트레이션을 위한 정량적 의사결정 기준을 제공한다는 점에서 학술적 및 실무적 의의를 지닌다.",
+   "detail": "41(4), 129-159"
   },
   {
    "id": "K8",
@@ -3079,6 +3084,7 @@ const DATA_I18N = {
    "key": "J7",
    "art": "wave",
    "papers": [
+    "K9",
     "B5",
     "B4",
     "B2",
@@ -3088,8 +3094,7 @@ const DATA_I18N = {
     "W7",
     "W6",
     "W3",
-    "W2",
-    "W1"
+    "W2"
    ],
    "img": "images/rcards/B5.png",
    "figFrom": "B5"
@@ -3610,14 +3615,6 @@ const DATA_I18N = {
    "venue": "Working paper"
   },
   {
-   "id": "W1",
-   "type": "wp",
-   "authors": "Junhyung Lee, Kyungwon Kim*",
-   "date": "2027",
-   "title": "A Data-Centric AI Framework for E-Commerce Purchase Conversion Prediction via Dynamic Marketing Knowledge Integration",
-   "venue": "Working paper"
-  },
-  {
    "id": "J13",
    "type": "intl",
    "authors": "Poongjin Cho, Kyungwon Kim*",
@@ -3824,6 +3821,18 @@ const DATA_I18N = {
    "doi": "https://doi.org/10.1016/j.physa.2013.06.016",
    "abstract": "The volatility of financial markets is often assumed constant, but phenomena such as volatility clustering and jumps in volatility suggest that this assumption is rarely true. Numerous studies have been conducted to investigate the jump or breakpoint of the volatility phenomenon, and their findings have been applied in modeling volatility. However, few studies address the issue from a practical point of view. Specifically, a financial crisis accompanied by markedly increased volatility can be approached from this perspective to suggest the persistence or termination of a crisis. This paper develops the ICSS-CRISIS algorithm, a new approach to identify a crisis period along with the conditions for the ICSS algorithm which represents the structural breakpoints of volatility. This algorithm recommends a guideline to determine whether an existing crisis in the market resulted from financial volatility, was terminated, or is continuing. The method is tested along with the ICSS algorithm to prove the effectiveness of Credit Default Swap index data.",
    "detail": "392(20), 4977-4988"
+  },
+  {
+   "id": "K9",
+   "type": "kci",
+   "authors": "Junhyung Lee, Kyungwon Kim*",
+   "index": "KCI",
+   "date": "2026.11.01",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406098",
+   "title": "A Data-Centric AI Framework for E-Commerce Purchase Conversion Prediction via Dynamic Marketing Knowledge Integration",
+   "venue": "Korean Journal of Marketing",
+   "doi": "https://doi.org/10.15830/kjm.2026.41.4.129",
+   "detail": "41(4), 129-159"
   },
   {
    "id": "K8",
