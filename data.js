@@ -169,8 +169,8 @@ const DATA_I18N = {
     "W3",
     "W2"
    ],
-   "img": "images/rcards/B5.png",
-   "figFrom": "B5"
+   "img": "images/rcards/K9.png",
+   "figFrom": "K9"
   }
  ],
  "lab": {
@@ -3096,8 +3096,8 @@ const DATA_I18N = {
     "W3",
     "W2"
    ],
-   "img": "images/rcards/B5.png",
-   "figFrom": "B5"
+   "img": "images/rcards/K9.png",
+   "figFrom": "K9"
   }
  ],
  "lab": {
