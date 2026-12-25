@@ -2314,6 +2314,16 @@ const DATA_I18N = {
   ],
   [
    "SCI Q1",
+   "Asian Journal of Psychiatry",
+   "https://www.sciencedirect.com/journal/asian-journal-of-psychiatry"
+  ],
+  [
+   "SCI Q1",
+   "European Archives of Psychiatry and Clinical Neuroscience",
+   "https://link.springer.com/journal/406"
+  ],
+  [
+   "SCI Q1",
    "Fractal and Fractional",
    "https://www.mdpi.com/journal/fractalfract"
   ],
@@ -2361,6 +2371,11 @@ const DATA_I18N = {
    "KCI",
    "경영과학",
    "http://www.korms.or.kr/"
+  ],
+  [
+   "KCI",
+   "지능정보연구",
+   "https://www.jiisonline.org/"
   ],
   [
    "KCI",
@@ -5217,6 +5232,16 @@ const DATA_I18N = {
   ],
   [
    "SCI Q1",
+   "Asian Journal of Psychiatry",
+   "https://www.sciencedirect.com/journal/asian-journal-of-psychiatry"
+  ],
+  [
+   "SCI Q1",
+   "European Archives of Psychiatry and Clinical Neuroscience",
+   "https://link.springer.com/journal/406"
+  ],
+  [
+   "SCI Q1",
    "Fractal and Fractional",
    "https://www.mdpi.com/journal/fractalfract"
   ],
@@ -5264,6 +5289,11 @@ const DATA_I18N = {
    "KCI",
    "Korean Management Science Review",
    "http://www.korms.or.kr/"
+  ],
+  [
+   "KCI",
+   "Journal of Intelligence and Information Systems",
+   "https://www.jiisonline.org/"
   ],
   [
    "KCI",
