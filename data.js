@@ -2079,7 +2079,7 @@ const DATA_I18N = {
  ],
  "memberships": [
   {
-   "date": "2025.11-",
+   "date": "2025.11-2026.12",
    "title": "학술 편집위원",
    "org": "PLOS One",
    "url": "https://journals.plos.org/plosone/static/editorial-board?ae_name=Kyungwon+Kim"
@@ -4997,7 +4997,7 @@ const DATA_I18N = {
  ],
  "memberships": [
   {
-   "date": "2025.11-",
+   "date": "2025.11-2026.12",
    "title": "Academic Editor",
    "org": "PLOS One",
    "url": "https://journals.plos.org/plosone/static/editorial-board?ae_name=Kyungwon+Kim"
